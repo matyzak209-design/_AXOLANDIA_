@@ -1,0 +1,139 @@
+
+
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #c2185b;
+}
+
+p {
+    color: black;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #fff0f5;
+    border-bottom: 2px solid #f0a6c2;
+    padding: 15px 35px;
+}
+
+.navbar-brand {
+    color: #c2185b;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: #c2185b;
+    font-weight: bold;
+}
+
+.navbar .nav-link:hover {
+    color: #e84d91;
+}
+
+.drawer,
+.drawer-header,
+.drawer-body {
+    background-color: white;
+    color: black;
+}
+
+.drawer-title {
+    color: #c2185b;
+}
+
+.btn-close {
+    background-color: white;
+}
+
+.uvod {
+    background-color: #fff0f5;
+    border-bottom: 2px solid #f0a6c2;
+}
+
+.uvod h1 {
+    font-size: 48px;
+}
+.card {
+    background-color: white ;
+    border: 2px solid #f0a6c2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-body {
+    background-color: white;
+}
+
+.card-header {
+    background-color: #ffe0ec ;
+    color: #c2185b;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.list-group-item {
+    background-color: white;
+    color: black;
+    border-color: #f0a6c2;
+}
+.form-label {
+    color: #c2185b;
+    font-weight: bold;
+}
+
+.form-control,
+.form-select {
+    background-color: white;
+    color: black;
+    border: 2px solid #f0a6c2;
+    border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: white;
+    border-color: #e84d91;
+    box-shadow: 0 0 5px #f0a6c2;
+}
+label{color: #c2185b;}
+.form-check-input {
+    border-color: #e84d91;
+}
+
+.form-check-input:checked {
+    background-color: #e84d91;
+    border-color: #e84d91;
+}
+.btn {
+    background-color: #e84d91;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: bold;
+}
+.btn:hover {
+    background-color: #c2185b;
+    color: white;
+}
+footer {
+    background-color: #fff0f5;
+    color: #c2185b;
+    border-top: 2px solid #f0a6c2;
+}
+#kontakt,
+#formular,
+#dokumenty {
+    scroll-margin-top: 85px;
+}

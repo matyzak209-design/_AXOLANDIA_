@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axolandia</title>
+
+    <link rel="stylesheet" href="kontakt.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+</head>
+
+<body id="nahoru">
+<nav class="navbar sm:navbar-expand bg-1 fg-2">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="#nahoru">Axolandia</a>
+
+        <button class="btn-icon navbar-toggler" type="button"
+            data-bs-toggle="drawer" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog class="drawer drawer-end" tabindex="-1"
+            id="navbarNav" aria-labelledby="navbarNavLabel">
+
+            <div class="drawer-header">
+                <h5 class="drawer-title" id="navbarNavLabel">Axolandia</h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="drawer" aria-label="Close">
+                </button>
+            </div>
+
+            <div class="drawer-body">
+                <ul class="navbar-nav">
+                     <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">
+                            Domů
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontakt">
+                            Kontakty
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#formular">
+                            Formulář
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#dokumenty">
+                            Dokumenty
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </dialog>
+    </div>
+</nav>
+<header class="uvod text-center py-5">
+
+    <h1>Kontaktujte nás</h1>
+
+    <p>S láskou k axolotlům a péčí o každý detail.</p>
+
+</header>
+
+
+<main class="container my-5">
+
+<div class="card text-center mb-5" id="kontakt">
+
+    <div class="card-header">
+        Kontaktujte nás
+    </div>
+
+    <div class="card-body">
+
+        <h2 class="card-title">Kdo jsme?</h2>
+
+        <p>Jsme tu pro vás i vaše budoucí axolotly!</p>
+
+        <p>
+            Máte zájem o některé z našich mláďat, chcete se informovat
+            o plánovaných vrzích nebo potřebujete poradit s chovem
+            axolotlů? Neváhejte nás kontaktovat. Rádi vám odpovíme
+            na všechny otázky a pomůžeme s výběrem vašeho nového
+            vodního kamaráda.
+        </p>
+
+        <h2>Naše kontaktní údaje</h2>
+
+        <ul class="list-group list-group-flush">
+
+            <li class="list-group-item">
+                Telefon: +420 777 123 456
+            </li>
+
+            <li class="list-group-item">
+                E-mail: info@axolotlhaven.cz
+            </li>
+
+            <li class="list-group-item">
+                Instagram: @Axolandia
+            </li>
+
+            <li class="list-group-item">
+                Facebook: Axolandia
+            </li>
+
+        </ul>
+
+    </div>
+</div>
+<div class="card text-center mb-5">
+
+    <div class="card-header">
+        Kde nás najdete?
+    </div>
+
+    <div class="card-body">
+
+        <p>
+            Naše chovatelská stanice se nachází v okolí Brna.
+            Přesnou adresu vám sdělíme po individuální domluvě návštěvy.
+        </p>
+
+        <h3>Možnosti návštěvy:</h3>
+
+        <ul class="list-group list-group-flush">
+
+            <li class="list-group-item">
+                Prohlídka našeho chovatelského zázemí po předchozí domluvě
+            </li>
+
+            <li class="list-group-item">
+                Osobní seznámení s dostupnými mláďaty
+            </li>
+
+            <li class="list-group-item">
+                Možnost konzultace ohledně vybavení akvária
+                a péče o axolotly
+            </li>
+
+        </ul>
+
+        <p class="mt-3">
+            Parkování: Po domluvě je možné zaparkovat
+            v blízkosti chovatelského zázemí.
+        </p>
+
+        <p>
+            Prosíme návštěvníky, aby respektovali klid našich zvířat
+            a dodržovali pokyny chovatele. Návštěvy bez předchozího
+            objednání nejsou možné.
+        </p>
+
+    </div>
+</div>
+<div class="card mb-5" id="formular">
+
+    <div class="card-header text-center">
+        Nezávazná poptávka
+    </div>
+
+    <div class="card-body">
+
+        <form>
+
+            <div class="mb-3">
+                <label for="jmeno" class="form-label">Jméno</label>
+
+                <input type="text" class="form-control"
+                    id="jmeno" placeholder="Vaše jméno" required>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="email" class="form-label">E-mail</label>
+
+                <input type="email" class="form-control"
+                    id="email" placeholder="name@example.com" required>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="telefon" class="form-label">Telefon</label>
+
+                <input type="tel" class="form-control"
+                    id="telefon" placeholder="Vaše telefonní číslo">
+            </div>
+
+
+            <div class="mb-3">
+                <label for="zajem" class="form-label">
+                    O co máte zájem?
+                </label>
+
+                <input type="text" class="form-control" id="zajem">
+            </div>
+
+
+            <div class="mb-3">
+                <label for="zkusenosti" class="form-label">
+                    Máte zkušenosti s chovem?
+                </label>
+
+                <select class="form-select" id="zkusenosti">
+
+                    <option value="">Vyberte možnost</option>
+                    <option>Ano</option>
+                    <option>Ne</option>
+                    <option>Mám základní zkušenosti</option>
+
+                </select>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="popis" class="form-label">
+                    Jaké máte zkušenosti?
+                </label>
+
+                <textarea class="form-control"
+                    id="popis" rows="3"></textarea>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="duvod" class="form-label">
+                    Proč máte o mládě zájem?
+                </label>
+
+                <textarea class="form-control"
+                    id="duvod" rows="3"></textarea>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="barva" class="form-label">
+                    Jakou barevnou variantu preferujete?
+                </label>
+
+                <input type="text" class="form-control" id="barva">
+            </div>
+
+
+            <div class="form-check mb-3">
+
+                <input type="checkbox" class="form-check-input"
+                    id="souhlas" required>
+
+                <label class="form-check-label" for="souhlas">
+                    Odesláním formuláře beru na vědomí informace
+                    o zpracování osobních údajů pro účely vyřízení mého dotazu.
+                </label>
+
+            </div>
+
+
+            <div class="form-check mb-3">
+
+                <input type="checkbox" class="form-check-input"
+                    id="novinky">
+
+                <label class="form-check-label" for="novinky">
+                    Souhlasím se zasíláním novinek a informací
+                    o plánovaných vrzích. (Nepovinné)
+                </label>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <button type="submit" class="btn">
+                    Odeslat nezávaznou poptávku
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+</div>
+
+
+<!-- DOKUMENTY -->
+<section class="text-center mb-5" id="dokumenty">
+
+    <h2>Dokumenty ke stažení</h2>
+
+    <p>
+        Chceme, aby každý budoucí majitel věděl, co ho při pořízení
+        axolotla čeká. Proto jsme pro vás připravili několik
+        užitečných dokumentů.
+    </p>
+
+
+    <div class="card mb-3">
+
+        <div class="card-body">
+
+            <h3>Vzor kupní smlouvy</h3>
+
+            <p>Vzor smlouvy k předání axolotla.</p>
+
+            <a class="btn"
+                href="pdf/01_vzor_kupni_smlouvy.pdf" download>
+                Stáhnout PDF
+            </a>
+
+        </div>
+    </div>
+
+
+    <div class="card mb-3">
+
+        <div class="card-body">
+
+            <h3>Chovatelský řád</h3>
+
+            <p>Zásady správného chovu axolotlů.</p>
+
+            <a class="btn"
+                href="pdf/02_chovatelsky_rad.pdf" download>
+                Stáhnout PDF
+            </a>
+
+        </div>
+    </div>
+
+
+    <div class="card mb-3">
+
+        <div class="card-body">
+
+            <h3>Checklist základní výbavy</h3>
+
+            <p>Co všechno připravit před pořízením axolotla.</p>
+
+            <a class="btn"
+                href="pdf/03_checklist_vybavy.pdf" download>
+                Stáhnout PDF
+            </a>
+
+        </div>
+    </div>
+</section>
+<div class="card text-center mb-5">
+    <div class="card-body">
+        <h2>Co bude následovat?</h2>
+        <p>
+            Po odeslání vašeho dotazu vám přijde potvrzení o jeho přijetí.
+            Následně si projdeme vaše odpovědi a ozveme se vám
+            zpravidla do 1–2 pracovních dnů.
+        </p>
+
+        <p>
+            Pokud budete mít zájem o konkrétní mládě, sdělíme vám
+            jeho dostupnost, aktuální informace a možnosti rezervace.
+        </p>
+        <p>
+            Před samotným předáním vám rádi vysvětlíme vše důležité
+            ohledně přepravy, krmení a následné péče.
+        </p>
+        <p>Naším cílem není pouze najít mláděti nový domov,
+            ale především zajistit, aby se dostalo do dobrých rukou.</p>
+    </div>
+</div>
+</main>
+<footer class="text-center py-4">
+    © 2026 Axolandia – S láskou k axolotlům
+</footer>
+</html>
